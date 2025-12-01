@@ -1,0 +1,47 @@
+/* Styling the header using ID */
+#main-header {
+    background-color: lightblue;
+    padding: 20px;
+    margin-bottom: 20px;
+    border: 2px solid #0077b6;
+}
+
+/* Blog title using class */
+.blog-title {
+    text-align: center;
+    font-size: 32px;
+    color: #023e8a;
+}
+
+/* Blog section box model */
+.blog-post {
+    background-color: #f5f5f5;
+    margin: 20px;
+    padding: 20px;
+    border: 2px solid #ccc;
+    border-radius: 10px;
+}
+
+/* Nested selector → .author span */
+.author .name {
+    color: darkred;
+    font-weight: bold;
+}
+
+/* Heading inside blog */
+.post-heading {
+    font-size: 26px;
+    color: #333;
+}
+
+/* Paragraph styling using class */
+.content {
+    line-height: 1.6;
+    margin-bottom: 15px;
+    color: #444;
+}
+
+
+
+
+
